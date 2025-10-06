@@ -1,0 +1,208 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ZenTask Design System - Pastel productivity theme */
+
+@layer base {
+  :root {
+    /* Base colors - soft and minimal */
+    --background: 250 50% 98%;
+    --foreground: 240 10% 15%;
+
+    /* Card backgrounds with subtle tints */
+    --card: 250 40% 99%;
+    --card-foreground: 240 10% 15%;
+
+    --popover: 250 40% 99%;
+    --popover-foreground: 240 10% 15%;
+
+    /* Primary - Soft lavender for main actions */
+    --primary: 270 50% 65%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 270 60% 80%;
+
+    /* Secondary - Light purple for subtle elements */
+    --secondary: 250 30% 92%;
+    --secondary-foreground: 240 15% 25%;
+
+    /* Muted elements */
+    --muted: 245 25% 95%;
+    --muted-foreground: 240 8% 50%;
+
+    /* Accent - Soft blue for highlights */
+    --accent: 210 50% 88%;
+    --accent-foreground: 210 80% 25%;
+
+    /* Status colors - pastel versions */
+    --success: 140 40% 70%;
+    --success-foreground: 140 80% 15%;
+    --warning: 45 85% 75%;
+    --warning-foreground: 45 80% 20%;
+    --destructive: 0 50% 75%;
+    --destructive-foreground: 0 80% 20%;
+
+    /* Category colors - soft pastels */
+    --work: 200 50% 75%;
+    --work-foreground: 200 80% 20%;
+    --study: 140 45% 75%;
+    --study-foreground: 140 80% 20%;
+    --personal: 320 45% 80%;
+    --personal-foreground: 320 80% 25%;
+
+    /* UI elements */
+    --border: 240 20% 90%;
+    --input: 245 25% 94%;
+    --ring: 270 50% 65%;
+
+    --radius: 0.75rem;
+
+    /* Sidebar - glass morphism effect */
+    --sidebar-background: 250 40% 97%;
+    --sidebar-foreground: 240 15% 25%;
+    --sidebar-primary: 270 50% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 30% 90%;
+    --sidebar-accent-foreground: 240 15% 25%;
+    --sidebar-border: 240 20% 88%;
+    --sidebar-ring: 270 50% 65%;
+
+    /* Gradients for enhanced visual appeal */
+    --gradient-primary: linear-gradient(135deg, hsl(270 50% 65%), hsl(270 60% 80%));
+    --gradient-card: linear-gradient(135deg, hsl(250 40% 99%), hsl(250 30% 97%));
+    --gradient-accent: linear-gradient(135deg, hsl(210 50% 88%), hsl(200 60% 85%));
+    
+    /* Shadows for depth */
+    --shadow-soft: 0 2px 20px -5px hsl(270 50% 65% / 0.1);
+    --shadow-card: 0 4px 30px -10px hsl(240 20% 50% / 0.1);
+    --shadow-floating: 0 8px 40px -15px hsl(270 50% 65% / 0.15);
+
+    /* Animation timing */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+
+  .dark {
+    /* Dark mode - deep purple/blue with soft accents */
+    --background: 240 20% 8%;
+    --foreground: 250 30% 95%;
+
+    --card: 240 15% 12%;
+    --card-foreground: 250 20% 92%;
+
+    --popover: 240 15% 12%;
+    --popover-foreground: 250 20% 92%;
+
+    --primary: 270 60% 70%;
+    --primary-foreground: 240 20% 8%;
+    --primary-glow: 270 70% 85%;
+
+    --secondary: 240 15% 15%;
+    --secondary-foreground: 250 20% 85%;
+
+    --muted: 240 10% 18%;
+    --muted-foreground: 245 15% 60%;
+
+    --accent: 210 60% 75%;
+    --accent-foreground: 240 20% 8%;
+
+    --success: 140 50% 65%;
+    --success-foreground: 140 80% 15%;
+    --warning: 45 80% 70%;
+    --warning-foreground: 45 80% 20%;
+    --destructive: 0 60% 70%;
+    --destructive-foreground: 0 80% 20%;
+
+    --work: 200 60% 70%;
+    --work-foreground: 200 80% 20%;
+    --study: 140 55% 70%;
+    --study-foreground: 140 80% 20%;
+    --personal: 320 55% 75%;
+    --personal-foreground: 320 80% 25%;
+
+    --border: 240 15% 20%;
+    --input: 240 10% 18%;
+    --ring: 270 60% 70%;
+
+    --sidebar-background: 240 15% 10%;
+    --sidebar-foreground: 250 20% 85%;
+    --sidebar-primary: 270 60% 70%;
+    --sidebar-primary-foreground: 240 20% 8%;
+    --sidebar-accent: 240 10% 18%;
+    --sidebar-accent-foreground: 250 20% 85%;
+    --sidebar-border: 240 15% 20%;
+    --sidebar-ring: 270 60% 70%;
+
+    /* Dark mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(270 60% 70%), hsl(270 70% 85%));
+    --gradient-card: linear-gradient(135deg, hsl(240 15% 12%), hsl(240 10% 15%));
+    --gradient-accent: linear-gradient(135deg, hsl(210 60% 75%), hsl(200 70% 80%));
+    
+    --shadow-soft: 0 2px 20px -5px hsl(270 60% 70% / 0.2);
+    --shadow-card: 0 4px 30px -10px hsl(240 50% 5% / 0.3);
+    --shadow-floating: 0 8px 40px -15px hsl(270 60% 70% / 0.25);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    transition: var(--transition-smooth);
+  }
+
+  /* Smooth scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/30;
+  }
+}
+
+@layer components {
+  /* Glassmorphism card */
+  .glass-card {
+    @apply backdrop-blur-sm bg-card/80 border border-border/50;
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Gradient backgrounds */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  /* Smooth transitions */
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+
+  /* Focus states */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background;
+  }
+}
