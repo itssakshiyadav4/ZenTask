@@ -36,7 +36,6 @@ const AuthPage = () => {
       // Save token
       localStorage.setItem("token", data.token);
 
-      // ✅ Redirect to homepage (Lovable Index page)
       navigate("/");
     } catch (err: any) {
       setError(err.message);
