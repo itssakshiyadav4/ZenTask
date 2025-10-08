@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+const API_URL = import.meta.env.VITE_API_URL || "https://zentask-yu0e.onrender.com/api";
 
 // 🔹 Helper to handle responses safely
 const handleResponse = async (res: Response) => {
